@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,25 +8,63 @@
     <link rel="icon" type="image/x-icon" href="assets/icons/technology.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <header>
-        <h2>TechNews</h2>
-        <nav>
-            <a href="index.html">Início</a>
-            <a href="contato.html">Assinar Newsletter</a>
-        </nav>
+        <div class="logo">
+            <h2>TechNews</h2>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="contato.html">Assinar Newsletter</a>
+            </nav>
+        </div>
     </header>
 
     <main>
         <section class="hero">
             <h1>O Futuro do Desenvolvimento Web</h1>
-            <p>Bem-vindo ao <strong>TechNews</strong>, o seu portal definitivo para acompanhar as <strong>últimas inovações</strong>, tendências e notícias do mundo tecnológico.</p>
+            <p>Bem-vindo ao <strong>TechNews</strong>, o seu portal definitivo para acompanhar as <strong>últimas
+                    inovações</strong>, tendências e notícias do mundo tecnológico.</p>
             <button type="button"><a href="contato.html">Ir para contato</a></button>
         </section>
+
+        <section class="notícias">
+            <h2>Últimos Artigos</h2>
+
+            <article class="card">
+                <img src="assets/images/IA.jpg" alt="Inteligência Artificial">
+                <span>Inteligência Artificial</span>
+                <h3>O impacto da IA Generativa no mercado de desenvolvimento</h3>
+                <p>Ferramentas de IA generativa estão a transformar o trabalho dos programadores, automatizando tarefas
+                    repetitivas e acelerando a criação de código.</p>
+            </article>
+
+            <article class="card">
+                <img src="assets/images/ciberseguranca.jpg" alt="Cibersegurança">
+                <span>Segurança</span>
+                <h3>Práticas essenciais de cibersegurança para aplicações web</h3>
+                <p>A implementação de práticas robustas de segurança tornou-se indispensável para proteger aplicações
+                    web contra ameaças e vazamentos de dados.</p>
+            </article>
+
+            <article class="card">
+                <img src="assets/images/cloud.jpg" alt="Cloud Computing">
+                <span>Cloud</span>
+                <h3>O avanço da computação em nuvem e novas arquiteturas</h3>
+                <p>A computação em nuvem permite que as empresas escalem infraestruturas de forma rápida e flexível,
+                    otimizando custos e garantindo maior estabilidade.</p>
+            </article>
+        </section>
     </main>
-    
+
+    <footer>
+        <p>&copy; 2026 TechNews - Todos os direitos reservados.</p>
+    </footer>
+
 </body>
+
 </html>
