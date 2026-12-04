@@ -30,6 +30,11 @@ header {
     padding: 20px 40px;
 }
 
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
 header nav a {
     color: #0f172a;
     text-decoration: none;
@@ -41,3 +46,122 @@ header nav a:hover {
     text-decoration: underline;
 }
 
+.hero {
+    background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url(assets/images/tecnologia1.jpg) no-repeat center center;
+    background-size: cover;
+    color: #f8fafc;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.btn-hero:hover {
+    background-color: #0ea5e9;
+}
+
+.noticias {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.noticias h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.noticias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.noticias h2 {
+    grid-column: 1 / -1;
+}
+
+.card {
+    background-color: #000000;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card span {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    align-self: flex-start;
+    margin: 15px 0 10px 0;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #9dbbe6;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f172a;
+    color: #f8fafc;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav {
+        margin-top: 15px;
+    }
+
+    header nav a {
+        margin: 0 10px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+}
