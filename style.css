@@ -47,7 +47,7 @@ header nav a:hover {
 }
 
 .hero {
-    background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url(assets/images/tecnologia1.jpg) no-repeat center center;
+    background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url(assets/images/tecnologia1.jpg);
     background-size: cover;
     color: #f8fafc;
     text-align: center;
@@ -132,6 +132,78 @@ header nav a:hover {
 .card p {
     font-size: 0.95rem;
     color: #9dbbe6;
+}
+
+.container-contato {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.secao-tabela, .secao-formulario {
+    background-color: #000000;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #0f172a;
+    margin-bottom: 30px;
+}
+
+.secao-tabela h2, .secao-formulario h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #e0f2fe;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #0f172a;
+    color: #f1f5f9;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #e0f2fe;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.btn-enviar {
+    background-color: #0ea5e9;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+    background-color: #0284c7;
 }
 
 footer {

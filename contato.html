@@ -4,9 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechNews</title>
+    <link rel="icon" type="image/x-icon" href="assets/icons/technology.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+       <header>
+        <div class="logo">
+            <h2>TechNews</h2>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="contato.html">Assinar Newsletter</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container-contato">
+        
+        <section class="secao-tabela">
+            <h2>Cronograma de Publicações</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Assunto</th>
+                        <th>Horário</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda-feira</td>
+                        <td>Inteligência Artificial e Automação</td>
+                        <td>09:00</td>
+                    </tr>
+                    <tr>
+                        <td>Quarta-feira</td>
+                        <td>Segurança e Cibersegurança Web</td>
+                        <td>14:00</td>
+                    </tr>
+                    <tr>
+                        <td>Sexta-feira</td>
+                        <td>Cloud Computing e DevOps</td>
+                        <td>10:30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="secao-formulario">
+            <h2>Receba Novidades por E-mail</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="idade">Idade:</label>
+                    <input type="number" id="idade" name="idade" required>
+                </div>
+
+                <button type="submit" class="btn-enviar">Inscrever-se</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechNews - Todos os direitos reservados</p>
+    </footer>
     
 </body>
 </html>
